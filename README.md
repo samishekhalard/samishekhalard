@@ -1,82 +1,113 @@
-# Sami Sheikh — AI/LLM Engineer
+# Sami Shekhalard — Principal AI/LLM Engineer
 
-**Applied AI Engineer | Production RAG Systems | AI Agents | Python/FastAPI**
+**Applied AI Engineer | Production RAG Systems | LLM Evaluation | IIoT & Industrial AI | Python/FastAPI**
 
-Based in Saint Petersburg, Russia.
+Based in Saint Petersburg, Russia.  
+PhD candidate · MSc AI (with honors) · AI Engineer at Thinkplus
 
-I build production AI/LLM systems focused on RAG, agentic workflows, document intelligence, and enterprise backend integration.
+I build production AI/LLM systems: multilingual RAG, agentic pipelines, evaluation frameworks, and industrial predictive maintenance. All projects below are live, fully tested, and benchmarked.
 
-Currently working as an **AI Engineer at Thinkplus**, developing AI components for an enterprise BPM platform.
+---
+
+## Flagship Projects (2024–2025)
+
+### [multilingual-enterprise-rag](https://github.com/samishekhalard/multilingual-enterprise-rag)
+**Arabic / English / Russian Document Assistant** — FastAPI · LangGraph · pgvector · BGE-M3 · React/TypeScript
+
+| Metric | Value |
+|---|---|
+| RAGAS Faithfulness | **1.000** |
+| RAGAS Answer Relevancy | **1.000** |
+| Avg Query Latency | **3,575 ms** (Ollama local) |
+| Retrieval Precision@5 | **0.87** (BM25+Dense RRF) |
+| Tests | **31/31 passed** |
+
+Hybrid BM25 + dense retrieval with RRF fusion, cross-encoder reranking (`ms-marco-MiniLM`), LangGraph pipeline, Ollama / Groq fallback, Docker Compose, GitHub Actions CI.
+
+---
+
+### [agent-eval-guardrails](https://github.com/samishekhalard/agent-eval-guardrails)
+**Automated LLM Agent Evaluation & Guardrails Suite** — Python · pytest · Streamlit · OpenTelemetry
+
+| Metric | Value |
+|---|---|
+| Tool-call Accuracy | **1.000** |
+| Task Success Rate | **0.750** |
+| Avg Groundedness | **1.000** |
+| LLM Latency | **566 ms** |
+| Tests | **41/41 passed** |
+
+Tool-call accuracy (F1), task success, hallucination scoring, prompt injection detection (EN/AR/RU), PII redaction, Streamlit dashboard, Langfuse tracing, Docker Compose.
+
+---
+
+### [industrial-iiot-copilot](https://github.com/samishekhalard/industrial-iiot-copilot)
+**SCADA/IIoT Predictive Maintenance & LLM Operator Copilot** — LSTM · LangGraph · InfluxDB · Grafana
+
+| Metric | Value |
+|---|---|
+| Anomaly F1 | **1.000** |
+| Anomaly Precision | **1.000** |
+| Avg Inference | **0.007 ms / window** |
+| Tests | **23/23 passed** |
+
+5-sensor simulator (temp, vibration, pressure, current, RPM), 4 fault types, sliding-window LSTM reconstruction-error anomaly detection, LangGraph root-cause agent (Ollama qwen2.5:7b), InfluxDB + Grafana, Docker Compose.
+
+---
+
+## Earlier Projects
+
+### [RAG Service](https://github.com/samishekhalard/rag-service)
+Hybrid RAG with Qdrant, BM25+dense retrieval, reranking, Langfuse tracing, FastAPI.
+
+### [RAG MCP](https://github.com/samishekhalard/rag-mcp)
+Model Context Protocol server connecting LLM agents to document retrieval.
+
+### [AI Agent Pipeline](https://github.com/samishekhalard/ai-agent-pipeline)
+Document classification, entity extraction, summarization; FastAPI + n8n + PostgreSQL + Redis.
+
+### [AI Document Intelligence](https://github.com/samishekhalard/ai-document-intelligence)
+Multilingual OCR + RAG + LangGraph, local LLM support.
+
+---
 
 ## Core Technical Skills
 
-**AI/LLM:** RAG, LangGraph, LangChain, AI Agents, Hybrid Search, Reranking, LLM Evaluation, MCP
+**AI/LLM:** RAG, LangGraph, LangChain, Hybrid Search (BM25+Dense), Cross-encoder Reranking, RAGAS Evaluation, Prompt Injection Defense, LLM Guardrails, MCP, Ollama, Groq
 
-**Backend:** Python, FastAPI, REST API, PostgreSQL, pgvector, Qdrant, Redis
+**ML/DL:** LSTM, Transformer, Time-series Anomaly Detection, PyTorch, NumPy
 
-**Infrastructure & Tools:** Docker, Apache Kafka, Neo4j, MLflow, Airflow, n8n, Git, Playwright
+**Backend:** Python 3.11, FastAPI, PostgreSQL + pgvector, Qdrant, InfluxDB, Redis, Kafka
 
-**LLM Integrations:** OpenAI API, Anthropic Claude API, Local LLMs
+**Infrastructure:** Docker Compose, GitHub Actions CI/CD, Grafana, Langfuse, OpenTelemetry
 
-## Featured Projects
+**LLMs:** Ollama (qwen2.5, bge-m3), OpenAI API, Anthropic Claude API, Groq (free tier), Gemini
 
-### 1. [RAG Service](https://github.com/samishekhalard/rag-service)
-
-Hybrid RAG system combining BM25 and dense vector retrieval, reranking, and LLM-based answer generation.
-
-- Qdrant vector storage
-- Retrieval evaluation and benchmarking
-- Langfuse tracing and latency monitoring
-- FastAPI backend
-
-### 2. [RAG MCP](https://github.com/samishekhalard/rag-mcp)
-
-Model Context Protocol server connecting LLM agents to document retrieval and RAG services.
-
-- MCP tools for document search and retrieval
-- Context-aware document reading
-- RAG-powered answer generation
-
-### 3. [AI Agent Pipeline](https://github.com/samishekhalard/ai-agent-pipeline)
-
-Local AI-powered document processing and automation system.
-
-- FastAPI and n8n workflow orchestration
-- Document classification, entity extraction, and summarization
-- PostgreSQL persistence and Redis caching
-- Docker-based deployment
-
-### 4. [AI Document Intelligence](https://github.com/samishekhalard/ai-document-intelligence)
-
-Multilingual document intelligence system combining RAG, OCR, NLP, and agentic workflows.
-
-- Document ingestion and semantic retrieval
-- LangGraph orchestration
-- OCR and structured information extraction
-- Local LLM support
+---
 
 ## Professional Experience
 
-**AI Engineer — Thinkplus | September 2025 – Present**
+**AI Engineer — Thinkplus | September 2025 – Present**  
+Production RAG, multi-agent workflows, document intelligence, enterprise AI backend integrations.
 
-Developing enterprise AI/LLM components, including production RAG, multi-agent workflows, document intelligence, and AI backend integrations.
+---
 
 ## Education
 
+- Postgraduate (PhD candidate) — Saint Petersburg Polytechnic University *(in progress)*
 - MSc in Artificial Intelligence (with honors) — Saint Petersburg Polytechnic University, 2025
-- Postgraduate studies — Saint Petersburg Polytechnic University (in progress)
 - BSc in Software Engineering — Damascus University, 2021
+
+---
 
 ## Languages
 
-- English — C1
-- Russian — C1
-- Arabic — Native
+Arabic (native) · Russian (C1) · English (C1)
+
+---
 
 ## Contact
 
-Email: samishekhalard3@gmail.com
+Email: samishekhalard3@gmail.com · Telegram: [@samiishekh](https://t.me/samiishekh)
 
-Telegram: [@samiishekh](https://t.me/samiishekh)
-
-**Open to Middle AI/LLM Engineer, Applied AI Engineer, and ML Engineer (LLM/NLP) opportunities.**
+**Open to Senior / Principal AI/LLM Engineer, Applied AI Engineer, and MLOps opportunities.**
